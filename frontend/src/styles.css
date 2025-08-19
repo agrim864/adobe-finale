@@ -1,0 +1,33 @@
+:root { --bg: #f6f2f2; --red1:#e53935; --red2:#f7caca; --ink:#222; --muted:#777; --pill:#fff; }
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(135deg,var(--red1) 0%, var(--red2) 100%) fixed;}
+.app-shell{min-height:100%;display:flex;flex-direction:column;}
+.topbar{display:flex;gap:10px;align-items:center;padding:12px 16px;background:#fff9;backdrop-filter: blur(6px); border-bottom:1px solid #fff6}
+.logo{width:20px;height:20px;border-radius:3px;background:#e41e2b;margin-right:8px}
+.brand{font-weight:700;letter-spacing:.3px}
+.wrap{max-width:1040px;margin:18px auto 48px;padding:0 16px;width:100%}
+.card{background:#fff;border-radius:14px;box-shadow:0 8px 24px #0002;padding:18px}
+.h1{color:#fff;font-size:28px;font-weight:800;margin:8px 0 14px}
+.h2{font-size:20px;font-weight:700;margin:6px 0 12px}
+.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace}
+.row{display:flex;gap:16px;align-items:center}
+.gap{gap:8px}
+.mt{margin-top:16px}
+.mt2{margin-top:28px}
+.btn{appearance:none;border:none;border-radius:999px;background:#e41e2b;color:#fff;padding:12px 18px;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.btn.secondary{background:#fff;color:#e41e2b;border:1px solid #e41e2b}
+.input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #0001;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.kv{display:grid;grid-template-columns:160px 1fr;gap:10px;align-items:center}
+.small{font-size:12px;color:var(--muted)}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:10px;border-bottom:1px solid #0001;font-size:14px}
+.badge{display:inline-block;background:#00000010;padding:2px 8px;border-radius:999px;font-size:12px}
+.pager{display:flex;align-items:center;gap:10px}
+.canvasWrap{position:relative;display:inline-block;border-radius:12px;overflow:hidden}
+.box{position:absolute;border:2px solid #1f6feb;background:rgba(31,111,235,.08);border-radius:6px;pointer-events:none}
+.toolbar{display:flex;gap:10px;justify-content:flex-end;margin-bottom:10px}
+.sticky{position:sticky;top:8px;z-index:5}
+.code{white-space:pre-wrap;font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;background:#111;color:#0f0;border-radius:10px;padding:12px}

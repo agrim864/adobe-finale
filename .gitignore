@@ -1,0 +1,51 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python basics
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.env
+.env.*
+
+# Python tools/caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs & coverage
+logs/
+*.log
+.coverage*
+htmlcov/
+
+# ---- Project-specific (backend) ----
+# Big / generated artifacts - don't commit
+backend/indices/
+backend/models/
+backend/storage/docs/
+backend/storage/pages/
+**/*.faiss
+**/vectors.sqlite
+**/chroma.sqlite
+backend/workers/__pycache__/
+
+# ---- Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.vite-temp/

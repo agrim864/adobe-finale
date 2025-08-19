@@ -1,0 +1,35 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      RAG_LLAMA_GGUF_PATH: /models/Meta-Llama-3-8B-Instruct-Q5_K_M.gguf
+      RAG_LLAMA_N_BATCH: "32"
+      RAG_LLAMA_N_CTX: "768"
+      RAG_LLAMA_LOW_VRAM: "1"
+      RAG_LLAMA_F16_KV: "0"
+      RAG_LLAMA_USE_MMAP: "0"
+      RAG_LLAMA_USE_MLOCK: "0"
+    volumes:
+      - ./backend:/app
+      - ./models:/models:ro
+      - ./data:/data
+    ports:
+      - "8000:8000"
+    command: >
+      uvicorn app:app
+      --host 0.0.0.0 --port 8000
+      --workers 1 --log-level info
+      --reload
+
+  frontend:
+    build:
+      context: ./frontend/readers-workspace
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE: /api   # so the SPA calls the proxied path
+    ports:
+      - "5173:80"             # browser → nginx
+    depends_on:
+      - backend
