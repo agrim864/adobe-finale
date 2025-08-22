@@ -49,3 +49,6 @@ frontend/node_modules/
 frontend/dist/
 frontend/.vite/
 frontend/.vite-temp/
+
+/models/hf-cache/
+
