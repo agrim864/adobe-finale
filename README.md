@@ -673,5 +673,3 @@ VITE_API_BASE=http://127.0.0.1:8000
 * `src/index.css` contains just `@import "tailwindcss";`
 
 ---
-
-If you want, I can drop this into a `README.md` file with a compact TOC and any repo-specific badges or screenshots you’d like.
